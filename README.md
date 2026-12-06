@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/LixVIII">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C41E3A&center=true&vCenter=true&width=520&lines=Salut%2C+moi+c'est+LixVIII+%F0%9F%A9%B8;D%C3%A9veloppeur+passionn%C3%A9;Tauri+%C2%B7+React+%C2%B7+three.js;1000+-+7+%3D+993..." alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C41E3A&center=true&vCenter=true&width=520&lines=Salut%2C+moi+c'est+LixVIII+%F0%9F%A9%B8;L'art+de+personnaliser;Tauri+%C2%B7+React+%C2%B7+three.js;1000+-+7+%3D+993..." alt="Typing SVG"/>
   </a>
 </p>
 
