@@ -24,9 +24,26 @@
 
 ### 🛠️ Tech & tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,tauri,rust,threejs,html,css,nodejs,git,github,vscode&perline=12" alt="Skills"/>
-</p>
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="170"><b>🩸 Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,rust,html,css" alt="TypeScript, JavaScript, Rust, HTML, CSS"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🎨 Frontend & 3D</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,threejs" alt="React, three.js"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🖥️ Desktop & Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=tauri,nodejs" alt="Tauri, Node.js"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🔧 Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code"/></td>
+  </tr>
+</table>
+</div>
 
 ---
 
