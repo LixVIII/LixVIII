@@ -41,8 +41,8 @@
 ### 📊 Statistiques GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LixVIII&show_icons=true&hide_border=true&locale=fr&bg_color=0d0d0d&title_color=c41e3a&icon_color=c41e3a&text_color=e6e6e6" alt="Stats GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LixVIII&layout=compact&hide_border=true&locale=fr&bg_color=0d0d0d&title_color=c41e3a&text_color=e6e6e6" alt="Langages les plus utilisés"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LixVIII&theme=radical" alt="Stats GitHub"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LixVIII&theme=radical" alt="Langages les plus utilisés"/>
 </p>
 
 <p align="center">
