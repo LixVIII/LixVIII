@@ -4,51 +4,38 @@
 
 <p align="center">
   <a href="https://github.com/LixVIII">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C41E3A&center=true&vCenter=true&width=520&lines=Salut%2C+moi+c'est+LixVIII+%F0%9F%A9%B8;L'art+de+personnaliser;Tauri+%C2%B7+React+%C2%B7+three.js;1000+-+7+%3D+993..." alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C41E3A&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+LixVIII+%F0%9F%A9%B8;The+art+of+customization;Tauri+%C2%B7+React+%C2%B7+three.js;1000+-+7+%3D+993..." alt="Typing SVG"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=LixVIII&color=c41e3a&style=flat-square&label=Vues" alt="Vues du profil"/>
+  <img src="https://komarev.com/ghpvc/?username=LixVIII&color=c41e3a&style=flat-square&label=Views" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/LixVIII?style=flat-square&color=c41e3a&labelColor=0d0d0d" alt="Followers"/>
 </p>
 
 ---
 
-### 🩸 À propos de moi
+### 🩸 About me
 
-- 🔭 Je travaille sur **[LixCore — Second Brain](https://github.com/LixVIII/LixCore-SecondBrain)** : notes, mails, jeux et apps réunis dans une appli de bureau Windows
-- 💬 Parle-moi de : dev desktop, 3D sur le web, productivité
+- 🔭 I'm working on **[LixCore — Second Brain](https://github.com/LixVIII/LixCore-SecondBrain)**: notes, mail, games and apps all in one Windows desktop app
+- 💬 Talk to me about: desktop dev, 3D on the web, productivity
 
 ---
 
-### 🛠️ Technologies & outils
+### 🛠️ Tech & tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,tauri,rust,threejs,html,css,nodejs,git,github,vscode&perline=12" alt="Compétences"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,tauri,rust,threejs,html,css,nodejs,git,github,vscode&perline=12" alt="Skills"/>
 </p>
 
 ---
 
-### 📌 Projet mis en avant
+### 📌 Featured project
 
-| Projet | Description |
+| Project | Description |
 |---|---|
-| 🧠 [**LixCore-SecondBrain**](https://github.com/LixVIII/LixCore-SecondBrain) | Second Brain : notes, mails, jeux et apps dans une app de bureau Windows (Tauri, React, three.js) |
+| 🧠 [**LixCore-SecondBrain**](https://github.com/LixVIII/LixCore-SecondBrain) | Second Brain: notes, mail, games and apps in a Windows desktop app (Tauri, React, three.js) |
 
 ---
 
-### 📊 Statistiques GitHub
-
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LixVIII&theme=radical" alt="Stats GitHub"/>
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LixVIII&theme=radical" alt="Langages les plus utilisés"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=LixVIII&hide_border=true&locale=fr&background=0d0d0d&ring=c41e3a&fire=c41e3a&currStreakLabel=c41e3a&sideLabels=e6e6e6&currStreakNum=e6e6e6&sideNums=e6e6e6&dates=8a8a8a&stroke=3a0a12" alt="Série de contributions"/>
-</p>
-
----
-
-<p align="center"><i>Merci de ta visite ! Laisse une ⭐ sur les projets qui te plaisent.</i></p>
+<p align="center"><i>Thanks for stopping by! Drop a ⭐ on the projects you like.</i></p>
